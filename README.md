@@ -5,3 +5,6 @@
 [ρ𝗋ⱺ𐓣ⱺυ𐓣𝗌 cc( ´∀｀)](https://pronouns.cc/@Harmonizingverses) ${{\color{#ffa8d9}\normalsize{\textsf{⋆. 𐙚 ˚}}}}$
 
  [𝐄𐓣 ρ𝗋ⱺ𐓣ⱺυ𐓣𝗌 ᵒ̴̶̷̤ꇴᵒ̴̶̷̤](https://en.pronouns.page/@HarmonizingVerse)
+
+
+${{\color{#ffa8d9}\normalsize{\textsf{꒷︶꒷꒥꒷‧₊˚૮꒰˵•ᵜ•˵꒱ა‧₊˚꒷︶꒷꒥꒷}}}}$

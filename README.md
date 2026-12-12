@@ -14,7 +14,7 @@ ${{\color{#ffa8d9}\normalsize{\textsf{꒷︶꒷꒥꒷‧₊˚૮꒰˵•ᵜ•˵
 <summary>${{\color{#ff82c9}\normalsize{\textsf{𝐁𝖿𝗒𝗂}}}}$</summary>
   <p>
     
-✦ don’t be afraid to talk to me! i really like socializing as long as i don’t have a dni/variants at my name! ՞⸝⸝ᵒ̴̶̷ 𓈞 ᵒ̴̶̷⸝⸝՞
+✦ don’t be afraid to talk to me! i really like socializing as long as i don’t have a dni/variants at my name! 
 
 ✦ i consider myself a pretty good listener and comforter! you can talk with me about your struggles and anything in our friendship that bothers you
 
